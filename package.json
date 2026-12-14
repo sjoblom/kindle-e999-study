@@ -1,0 +1,16 @@
+{
+  "name": "kindle-e999-evidence",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Generator and results for a 14-file Send to Kindle E999 experiment (9 Dec 2026)",
+  "type": "module",
+  "license": "CC0-1.0",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "generate": "node generate.mjs",
+    "check": "node generate.mjs --check"
+  },
+  "dependencies": {
+    "fflate": "0.8.3"
+  }
+}
